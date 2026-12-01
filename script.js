@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // full_love: "Trọn yêu thương",
             cover_invite: "Thân mời",
             open_invite: "Mở thiệp",
-            story: "Chúng tôi đã cùng nhau viết nên<br>câu chuyện tình yêu suốt những năm qua...<br>Và chương tiếp theo sẽ bắt đầu sau",
+            story: "Chúng tôi rất mong được đón tiếp sự hiện diện quý báu của toàn thể quý vị khách quý trong ngày trọng đại và đặc biệt nhất này. Sự có mặt của quý vị là niềm vinh dự lớn lao, là minh chứng cho tình yêu thương cũng như sự chung vui, chia sẻ niềm hạnh phúc trong khoảnh khắc ý nghĩa nhất của cuộc đời chúng tôi.",
             wedding_day: "Ngày chung đôi",
             invite_intro: "Trân trọng kính mời tham dự buổi tiệc cưới<br>cùng gia đình chúng tôi",
             at_venue: "Tại địa điểm:",
